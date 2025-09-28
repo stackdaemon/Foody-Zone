@@ -1,0 +1,19 @@
+@import "tailwindcss";
+/* body{
+     background-color: #323334;
+} */
+.liStyle{
+     @apply mr-5 rounded-sm py-1 px-3  font-medium bg-transparent border border-[#FF4343] text-[#FF4343] hover:bg-[#FF4343] hover:text-white
+
+}
+*{
+     box-sizing: border-box;
+}
+body{
+     background-color: #b8b8b8;
+}
+/* bg-[#FF4343]  */
+
+.price{
+     @apply rounded-sm py-1 px-3  font-medium text-white bg-[#FF4343]
+}
